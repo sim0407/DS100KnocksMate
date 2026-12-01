@@ -1,6 +1,6 @@
 # 教材用PostgreSQL。初期化（スキーマ作成・CSV投入・ロール設定）をビルド時に済ませ、
 # 起動を速くし、コンテナを作り直せば常に元の状態に戻るようにする。教材DBに永続ボリュームは使わない。
-FROM postgres:16.15-trixie@sha256:ca0bd484cb98bf4b24eb1010e73fb3fcbd6714d240fbc1a10eea5b7dbecb641d
+FROM postgres:16.16-trixie@sha256:ce81150802644ddfac1db4da9e63be6f2a3818aa6ee98a7a28838aeea65dc37a
 
 # 上流と同じ ja_JP.UTF-8（日本語の並び順・メッセージ）
 RUN sed -i -E 's/^# (ja_JP.UTF-8 UTF-8)/\1/' /etc/locale.gen && locale-gen
